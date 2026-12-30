@@ -1,0 +1,26 @@
+{
+  "name": "festpass",
+  "version": "1.0.0",
+  "description": "Concurrency-safe college fest ticketing, Razorpay Test Mode payment processing, QR pass generation, and venue check-in platform.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js",
+    "test:concurrency": "node tests/concurrency.test.js",
+    "seed": "node -e \"require('./src/db').initDb(); console.log('Database initialized and seeded.');\""
+  },
+  "keywords": [
+    "ticketing",
+    "razorpay",
+    "qr-code",
+    "sqlite",
+    "college-fest",
+    "concurrency"
+  ],
+  "license": "MIT"
+}
